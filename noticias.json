@@ -1,13 +1,470 @@
 {
-  "generated_at": "2026-12-11T06:38:25.493996Z",
-  "status": "partial",
-  "sources_ok": 12,
+  "generated_at": "2026-12-11T11:17:26.975378Z",
+  "status": "ok",
+  "sources_ok": 13,
   "sources_total": 13,
-  "new_articles": 282,
-  "errors": [
-    "Google News / México: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "new_articles": 242,
+  "errors": [],
   "articles": [
+    {
+      "id": "7d4b5240fc5117879e041b67",
+      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+      "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T11:14:50Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "be4f057b046948fa1c2620e6",
+      "title": "S&P 500 and Dow Suffer Worst Selloff in Weeks as Inflation Fears Return",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-suffer-worst-110656793.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T11:06:56Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "4aaf36b529743997cd05f78c",
+      "title": "Incertidumbre por el T-MEC: Banxico advierte posibles efectos en la economía - Diario de Yucatán",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb0RQcERDa2tpeGg3VWNPTlBIczVMWDlURzloY3piekhaOFk2MDVHTjVrVzNyQ2tweWZQTUtOZU9Eb1c0SlBlSnBvZElCV2FBcC0ydTl6bVFFLVlINmk4c2NxUk9ocmxSN0xTZmw4ZjRCOTlWejl6WkpWanBCMjVpdFpzNjVZS2JVTVNadVlBQUdtekZwYWJPYUxUTTNvcGlTVXEtU1c3NXYxdVJHUG9RYVNOSGlwakZqR3Q5azFZSXh4Wms?oc=5",
+      "source": "Diario de Yucatán",
+      "category": "México",
+      "published_at": "2026-12-11T11:00:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "9d16eeaf415a0d60fa2acae0",
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+      "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T11:00:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "2f8638c6a3f26d4f6ffd1b67",
+      "title": "The Fed just hiked into stocks' worst December start since 1980: Chart of the Day",
+      "url": "https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T11:00:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "bdac77665e3fe76f909b8faf",
+      "title": "Nvidia Announces New Chip Export Safeguards as US Lawmakers Raise National Security Concerns",
+      "url": "https://investorshub.advfn.com/market-news/article/41662/nvidia-announces-new-chip-export-safeguards-as-us-lawmakers-raise-national-security-concerns?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:58:59Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "562c8b833649047da8703a51",
+      "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:56:38Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "bfd63d5b2cabf67be6962ea0",
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:54:11Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "8e3144f4be9c5fc190103d7d",
+      "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+      "url": "https://www.fool.com/investing/2026/12/11/what-happens-to-nvidia-stock-if-jensen-huang-leaves-for-good/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:50:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "b6b5d2b5e4cfb573c73e8a7c",
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:47:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "dc7d26747c4691323734e206",
+      "title": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUk1MUwzb19WV0FvakFaa2tDSWNBNEswNFJuVUExWXJabEpGMkpLVW1lR0ZpYXk2N28zMXpvYk9DX1VMZ2FpZnJZbU05Zm9fUGI3R1phQUJWVXpZUGs1ZFN5aEdqWkg0bHA4MFZKbVhPbFAxNE1qVEtBOW5CeGVlTnl1R1RpUDFzUWRVQURscG9DWG5rVkNSSllweVI0aVh6Qlc0UUZYdGl1a1E?oc=5",
+      "source": "www.stonex.com",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T10:46:53Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "ff1ab11f25cb92dde9e42c34",
+      "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:38:05Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "17ea3c53858751c4b7ad0910",
+      "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared.",
+      "url": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:26:01Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "243e0183726f5449979c88a7",
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+      "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:21:34Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "31855169ba390e86f750abca",
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkwzSVY4bXBzSjNlcVY5VFc1VDR0bXBDamt2SWM2MDBWSlJIbWQxZmdHdDAyR2ZNMXVLY3JZeXZhRW9PVGhNSVpmbEFnRHVzeDdFajcwbzJlYnZCaTdFbjRSUWNBZUd5UlhHWEJseW5tYmt2c1FxUEFER2UzM3FFZmNvbGtfMzZHNkRVdEJjYk9HX3Z0dWhNUUNiQ3FmMG1iNm1RN2xaMjFva0Ric2FpWkZEMGlaQXRZSUpxeWNxYVhhNkpKa3NyZl91eFVab19ZWjZLSQ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:21:34Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "8662627095dccc6f61ec9344",
+      "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "source": "Reuters",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T10:11:24Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "df200361a812e4b2fc76e874",
+      "title": "Banxico se desmarcó de la sincronía que tenía con la Fed de cara a 2027 - Reporte Indigo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQay1rOEFmTkRmQ3h0d0ktdTJ6enJzdlhCOVdiV2FTb1FwdzdvdTNNTkxVT2NkV08tN3JPbS1oNDllMkkwMVplZVIwLWM0eXk5RklQRW9DalZiSHdlZUJRUjBPajh3MkZkZTJCa3pRWmVscXdFOUtqU1QxQVFRQjRZVVFydDN0SGwwYk1SV1B1d1F4MkM1SDBoS3BkSmkxZGxNaTZiSS1uek9yNjRqUVJfMnVYTWNNVktVdzZmTzNiamtrbU9UQkE?oc=5",
+      "source": "Reporte Indigo",
+      "category": "México",
+      "published_at": "2026-12-11T10:10:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "3778507a7ebdd09668c89bdf",
+      "title": "Don't Look Now, but the Yield Curve Is Close to Inverting Again - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzR5MnQ1R1lqaEJnTkExaTBhMDROdm5zQ2tnYzZ3d2ltMk50SUtpblVWcUtvbTZmWC1tTkc4ejNuYTdqX1loTVF1V2FMSDMwYjh2NENnUlhpSVgza1JRSFdSLUlmQ0piTUdjeEt4b1ZoZTFaalNHSUNFcGVhWEJQcmtWWGtBdlY0ZWVCZXZrQ09LUzAtRTJDaUV0bw?oc=5",
+      "source": "Business Insider",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T10:10:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "e2968f1b3b0ae847283c573e",
+      "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
+      "url": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:06:01Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "ca0b77bd2959c415be2083af",
+      "title": "Prediction: This S&P 500 ETF Will Outperform the S&P 500 Over the Next Decade. Here's Why.",
+      "url": "https://www.fool.com/investing/2026/12/11/prediction-etf-will-outperform-the-sp-500-over-the-next-decade-heres-why/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:04:01Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "289291564529d31d359909ab",
+      "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:02:19Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "9c2d4fdc445abc788f2cbad4",
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:02:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "5d0329dbc3a0496a052da22c",
+      "title": "Market Chatter: Nvidia-Linked Megaspeed Carried Out Business Dealings With Shuwei Shao Despite Rejecting Involvement",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-linked-megaspeed-100040167.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:00:40Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "08521b907d97c939485b01f9",
+      "title": "The market is starting to separate the AI winners from the losers",
+      "url": "https://www.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:00:20Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "6d3fcd2c996bd5a01aebe170",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-11T10:00:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "441fcf214760c71e36ef26f6",
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:59:38Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "af8ecbcec371ce230ffafdbf",
+      "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T09:58:53Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "ea174c8eacf17a7b2de2ecb5",
+      "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street",
+      "url": "https://investorshub.advfn.com/market-news/article/41656/us-stock-futures-fall-as-ai-financing-concerns-deepen-treasury-yields-decline-and-oil-prices-slide-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:58:53Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "730085f9b9eccda0a0a9caa6",
+      "title": "Tech selloff deepens amid AI anxiety; Treasuries gain - what’s moving markets",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-selloff-deepens-amid-ai-093959387.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:39:59Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "f2b00aca3ac2839bb65dfd38",
+      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5",
+      "source": "WSJ",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T09:39:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "a818e604c139a31611b66023",
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:32:09Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "916defbb31b62995472164c5",
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:32:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "da33f60ec9ef0d1f61c79a66",
+      "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T09:25:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "3f592bcd4841c6caf9ebea91",
+      "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
+      "url": "https://www.fool.com/investing/2026/12/11/donald-trump-just-threw-federal-reserve-under-bus-again-but-hes-missing-big-picture-on-inflation/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:25:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "23f3f86735f75bbc9ce88275",
+      "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:24:30Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "7253061862c8019bc1040627",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:18:20Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "f083d7ec4b5f7b3fb94c9e12",
+      "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+      "url": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:15:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "afe3adfc63620e7dbf4f7644",
+      "title": "Armadoras que importan autos chinos a México a pesar de aranceles - Segundo a Segundo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEdVSnpHbFdleS1SeEtfaHlva1VXbzZJaG5Bdm81TDJGeUEwM2hjSmpaSkpHRGVWNjduN3ZDd0Yxam12dGU1MHd2ek1hMzNGbXFJdlpmTTdDQ2JLTk1KVEY5b3p0RjhHZG82SWhLclJuVmJIXzh2VFRqM3drR0V2dFNfVTJNNldFZXdacU1VRHZ1Q1JwcEIyQUZn?oc=5",
+      "source": "Segundo a Segundo",
+      "category": "Política",
+      "published_at": "2026-12-11T09:13:36Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "f4f82c84f7311c583b5b3102",
+      "title": "UK economy stalls in October but AI-linked sectors race ahead - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSy1nSVBrYW5pRERPUDYxeGRGamRtSjk1YnJLcF9Bcm95eFhLeHhSVURHaGtYME1MUUV0bWVYQU9kNTBaWWlTMjVFMlIyM1V4eVE3Ul9RQW5VaGRuZmxEMTM0d1k3OGNEaXJNQXNNeFI3T0pKTGdaMFVEcUxQT1J1WHpyX05Fdw?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:08:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "7f41625df0a6aa81ec18911a",
+      "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVJFUGZzSnE3c0VWZ3Q2ZFVBdkIweXFacnhXQVdFYmJZZTNOTTBPdjRIQ1V5dGpXR2JxbnNxbmk4WVJqZ3dtU1phS2JQdUNCdW1UU1g1UnkxeVMzYmhSRmJpTlI2UXhLdjVQMm1SNVZfMEFvTDlkeFluTk40QjdscWpuR3E3X05YTnFTSGJKdEEza1RtSFlISTYxTkFxVzM4TlI2Q3Zia19tZzcyZjMzTXlfUkhvMWVIZGNQal9wdmxmanVMMXBHXzFzT1VRbUpvLW1reFpB?oc=5",
+      "source": "The Motley Fool",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T09:05:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "0f9df807b030711b39fdc5da",
+      "title": "How Risky Is Nvidia Stock Right Now?",
+      "url": "https://www.fool.com/investing/2026/12/11/how-risky-is-nvidia-stock-right-now/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:05:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "70a609287cabf41d7eb757cf",
+      "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+      "url": "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-slide-fed-090441904.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-11T09:04:41Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "27b578606b76d40f45656c33",
+      "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
+      "source": "Seeking Alpha",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T09:04:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "a6987b6dbcb97a91961e1727",
+      "title": "Top 7: armadoras que importan autos chinos a México pese a los aranceles - Excélsior",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclM5Tlh0R2JnUE9VbnRjaFNwOUlmUGltY0g0M251RUF4ZzdlOF9mMmQ2Z2JEUHRsTVY5WC1Hd1h3RHN1MEdfTFN5ZElkX2psaTZfRWlKUXZTa1ZwVXJjcU5ZM0Vlek9oM2RRVTlkZnlmVmEtcVdrNEtIbFVRZXpCamwtTmg2bXI5YmVBQVpkQ05QMTFqdmY5Q0hIQ21iaVRnZXFr0gGoAUFVX3lxTE5UZ0poc2hFZlFvWF9nNUpZMDF1Z0E5UjUyVGY0MGRBS1AtRzlCMkc1NHo1eXhMOWVTRnd0MjIwOFowZEVBVkZiWlZ3b29COXVaWDkxcGZUOGc5YlZkZ2E4N2ZyYzBHRVFNbHdZV0NBSkx0emExVXdzSGVlNEVGUHlCbzVmdlNsYl82MzNqV1pUU2pITi02VTRhb0dMSjdaak1VNG42eVhTdw?oc=5",
+      "source": "Excélsior",
+      "category": "Política",
+      "published_at": "2026-12-11T08:05:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "84234994e1d8e14e15fde112",
+      "title": "Best Value Stocks to Buy for December 11th",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-december-074400117.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T07:44:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "e95eae7ae1bf332057673fed",
+      "title": "The days of BOJ's 'magic' guidance for markets may be numbered - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl9LNGJIOGp3UnM2dlc2V0V3bUIxMXJUenJhWEc5c3loLUJWQjVSQlQ0elZpQWNNejNkeDBBdGRVYnd1RmVPWlluN0JDMHhxZUdPZEFlTG0wTm43VGJFVHRJb05Qc3hSMHJONXpQYVhzN0FZY20xRDdrWk9PUEM2Q3BZa0psNEVLVjZpd2xlWXhPUnNFM1VueEJEUU9mNU5IMFNrNmN3?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T07:38:12Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "bbf2ea23dc25a619345d4bb6",
+      "title": "Aprueban reformas económicas, de justicia y bienestar - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMjI4NlZCTmU1M2xSM1pIekVKcWVYb0dWR18xMkdiLXFOUVBlcmt1M0d6RHpyY3p3U0FGR25RRzU2bzJvOGlQTVhnS2hxN2N4Rkh1MFVVRi1jOVBfZXdXby1nMzdUUGhwd2V3aW5YbzNONUJWSXlibnl4NjNsLS14cFBIR1hPUFRCRDJkRHpkdzRTRHB4N2tVTC1KX24zRVJORzlhNDJ6eTl6NmdHVWfSAbMBQVVfeXFMTWJQWVhrbHpXaWtMUmczLV96bTNNckx1TXRhdVZKN0thR1FCbTFoUzhEWDlIcnZsTmRXcGVYRkV3Y2M1ZURxNURuQ2NQLUZaNVowNFFjTlRVcGwwVzhmZE5BenpzY2RjS1ZEUXFZdmNkckN0clhBZVVpZ1QxTDRJa2F6WXBtV3llcWxhaTlfOFFYekduNHVXMUpERWI1T3ZzZmZuR050UkdjMVJKVjU3X0w5b2c?oc=5",
+      "source": "El Economista",
+      "category": "México",
+      "published_at": "2026-12-11T07:35:04Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "0324e8ae4e2d227a90000e6e",
+      "title": "COMBUSTIBLES EN MÉXICO (I) - Diario Presente",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52VTZJMHBUV1l3OTRvNmo0SkFlOXZ0U2lxRmhESDVIbFAwV0FCRVZ3RDJhMEQ5Qlg4bkl5eGkzTmhDcVk4dWFWR2p0OFZFMWpGdlZYRl9yZDR3UzJfS1o4dzdXT2hsdXdqWklpM2Jnby15OFVHRjVIaNIBfkFVX3lxTE9tRHcyOGlBZDJaMEFsdlM3OFVaS3JGd0tTVkRJUlAzaU1rUlc3V1Zfc2pSU2Z4VFRlbE54R29CLThabllDbWcteHp3NXhjbk05R0lhMVlTNktBVnh4blF5RUxiWFVkVm5kdmxuUDZqeXdWcHpybktGamhRMlMzdw?oc=5",
+      "source": "Diario Presente",
+      "category": "Política",
+      "published_at": "2026-12-11T07:24:32Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "bae5ca64667eee0b6ef834cb",
+      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
+      "source": "CNBC",
+      "category": "Estados Unidos",
+      "published_at": "2026-12-11T06:56:14Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "6f2fe4f47fa877d033534595",
+      "title": "Western Digital’s CFO Sees “a Very Modest Cost per Terabyte Going Up.” Margins Hit a Speed Bump",
+      "url": "https://www.tikr.com/blog/western-digitals-cfo-sees-a-very-modest-cost-per-terabyte-going-up-margins-hit-a-speed-bump?ref=yahoofinance&tlnk=yf-261211-7qmvh2j8&.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T06:54:57Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "b2485edfc3d947f2040977d2",
+      "title": "Brasil debuta en China con la emisión de bonos “panda” - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFRmUHdxaHlwSGNNODEyUjhCWTY3aVBYNk1rZWRFeV9YSXpWLW0zZjJrWmFZUXVjeGRCMjNwcXI4c1dFUnp6WU02bU1LbndzT1hRUVVxVVZJUU9aajR2TjZkSEI0a1hGWk91V2RBbTA4Mi1DTktNX3NkdFdUcGxiQngweE91NmYzcmVEakZ0TmhCTnMxSzRRTllQZVNoR2l0R2Nj0gGoAUFVX3lxTFA4bWVQbEFVZ1JSVmJQQk9aOTI3ZWpCRk0tNm5mYTIzTXRhbmJKQTNRUW01d3B0emxybkRqUzFDZzZselN1eFRJODdKS0xTb1pLRTEtbjRIZ0Fhb3FtOTVmRUdFTll6dGZVbEZTaHJacVlVZjM4Z0Q1OFVfbmI1amRrdVUwWGl3RzE4TTI1dWFjNElOMVdCNEU3SEhrMlN6ODNISjFrQzB6Sw?oc=5",
+      "source": "El Economista",
+      "category": "México",
+      "published_at": "2026-12-11T06:41:49Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
     {
       "id": "28043227b0f95f902fe9c6b6",
       "title": "Productividad repunta y se acerca a pico precovid - El Economista",
@@ -25,6 +482,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T06:21:36Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "a0eec3cfe5f317ffcb244ade",
+      "title": "AI debt binge is starting to rattle credit markets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T06:20:27Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "25739097e4dc5d29ddc0f426",
@@ -45,6 +511,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "0ff41dbba5dc167b6663ede0",
+      "title": "Con creces ha pagado México el muro: Trump - El Diario de Coahuila",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3k5QjdDRDRTUVV1Q3FEbXhaNlRNQ0drTENnbWFKcGNwMndIX05NekhVQU9KNG5vcXZPTm5xamJkSk5tVlN0MTJJRWV1LXJuRnM0MWkzaDNyNFhyMVdna0hhRTZkTDk3MXVPeEkzRFl5VndwYnpWUlRjTE9qMWNhX2ZubXNhVkpCdFctbzZpaUw?oc=5",
+      "source": "El Diario de Coahuila",
+      "category": "Política",
+      "published_at": "2026-12-11T06:13:04Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "3dd1cab1de328f049fa1d7ee",
       "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
       "url": "https://www.fool.com/investing/2026/12/11/if-silver-gets-back-to-its-january-high-here-s-what-a-usd5-000-investment-today-would-be-worth/?.tsrc=rss",
@@ -61,6 +536,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T06:01:02Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "8e1a469705d8a6b623f90680",
+      "title": "Morning Bid: AI, AI, AI... so who pays for it? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xVTR6RGFKeThmRWZXaThUclVZeTdTdllwZzBqbUpYc2U5UTRGc0RLZi03dHNGcHJXS0IwV2lGOG5JazN3SVRELTRlTUpKNWdYOEdMZHBfVHNTVThhNmkyUU5OMVFjN0RUbUstQlVnN3d0cnJtU2I3UlYyNnJXak0?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T06:00:10Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "c8dfe500e1201f44f16afd8b",
@@ -81,6 +565,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "be493ad695929e6be260b0f1",
+      "title": "Standard Chartered says Bank of England to raise interest rates next week - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcngwQlFwTDB3aER4anZrMzd4cXlOYVRBSXZwdGhmT1daVEwtRFdQTVE5ZVNNR3gxWU1fNF9zOE44cl92aTlJSktyR0hDWkVPaGlpZWxTeUl1ckxBdlF3OUtjbGRLRGFwTXRoYjZRdzdNLXFtR2RjdmVqT0xhVVdTc0VmYTdmZUxqZ1JmelhBcHh5WFRUSno3NVZlUnJMcThia3ZGTkZlZGhiM1F3QTdobVp5UGdFUmRUaHc?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T05:55:29Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "85a1c92da17a52960ef39239",
       "title": "El veneno de cambiar las reglas - El Economista",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVNuMS1ySGhwbEd0ZEJMTWxmYU5LeDYyRnBPVjAtMkhEdTFKR3JNSms1VVQtVGMzbi1yY0t4U0lxYXpKYWRIbFIzMUx1RW41dHBtbW10UlhQOGdWUkFDZzlmWTM5eFowdXVDazV0TmJ4a2lkWm1PYnZKM0VGWFNScVQyQzVXMGFOTkHSAY8BQVVfeXFMT2ZsejdLTEJaQkRsREphWHRvN3pONW5VMG10aDVXcXdkdmRyRUhIWUN6ZFpOcy0yUzVReVF1RDJCOW1CZEhwbUwxTXpoZmxpUXkzRU8tUHF5cFFKdm1vN2J0Ql8xZG1YWkduMTU2X3cwVlhrcXNLNVFZczg5VVZ2YTVzeFM0VkVwU0Z4TFk5NEU?oc=5",
@@ -97,6 +590,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T05:50:42Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "7a7d45301c3f09eb3eea2afc",
+      "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnQ2eEU1TEtlSW0xNXlfdUliajVYVGtKZW00QmNaendkTHRqX0xVdWlOTWxWVWxXc245eGFsMGNWcVlrUW02NlNlX3diRTdfcmlkRTJlb1FVNUQ4c0RTa3NQTHgwdjNEUjA4MVlOT05QOUFxdVM0Y2ZrVHZzNXVnY3l1anlZRTVydk5qdl9jbWY5Y0xfbkRIYmxB?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T05:50:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "461d8c4c700641ecef5b2039",
@@ -124,6 +626,15 @@
       "category": "Estados Unidos",
       "published_at": "2026-12-11T05:07:00Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "dfdbc9eea525d3c77ee8eeaa",
+      "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It “Good Volatile.” Time to Load Up?",
+      "url": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h&.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T04:59:54Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "8dcce0a9312901084cb43e31",
@@ -160,6 +671,15 @@
       "category": "Política",
       "published_at": "2026-12-11T04:45:45Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "7613db5c86fdfdae7244903b",
+      "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-sink-inflation-report-044126250.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-11T04:41:26Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "2e2170d11195e039c41158f6",
@@ -306,6 +826,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "ddad281df59aed9ca5bf62be",
+      "title": "Asia stocks tumble as AI funding fears hammer chipmakers - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbVg2SEdkTTVUazQ5eS00THhHRU16cjVYdzF5blR5VG1YR3FCbjNvbXBreVNXSy14RkJmcGRlV3VjVm9tbzdTQ0pCcjZBOWhCTDV1d0lWbzlWbzB4U3R6cmRIQXNfYWc4b2FoOHl2QThieEtTUlhhQ28ySnFvZTFXaGxzT05DcThobk95Tkd5ekI1WU1hWU1NMnk3RGNOZ2dBOTY4?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T03:46:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "e4a174f1d5649aa4dc875577",
       "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
       "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
@@ -333,6 +862,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "42109fb606a967fd82c4d5e9",
+      "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY2Exa3pQamxCSkNTR0NIRG8tVTlMY0pmTWRnVTYxZFlIMU9DZTRoYzVnMlR0aHBqQW8xT0NFOFFyUjVva2pMT1NEUXdIMHVzNzJndER0SThMM1RaVDVlSDNqV3VLZkJiX2Z4TldyVGNkcXRXNjlXQ184Mk4xaVRTSWJybGxac21nOXJBTUFKTXJjRlZhdnotcE13?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T03:21:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "d5609d929eb8f12d9fc539ad",
       "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
       "url": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
@@ -349,6 +887,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T03:17:00Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "7223bd2e37fc98c24907dc9b",
+      "title": "Chalmers' budget savings swamped by worsening economy - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazBuaUdMczAzTWFKWWxmdklRZUNyeEtsOFVVUGRFRzhCUmF6Z2EwTjF0Y2IzSHU2Tnp1Zjg2T0phbkF0SnU5N3JQWG03QVdwZVo1RDJiUEhIOEs2bnVzTGluNkhxZlI1dksyeHU4bUhuZWlfX3F1ejNya29ZX2JiMXdGTQ?oc=5",
+      "source": "Yahoo Finance Australia",
+      "category": "Mercados",
+      "published_at": "2026-12-11T03:17:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "fe6db83cbf39aaf01c10c4f4",
@@ -376,6 +923,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T02:59:02Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "8685f9dd5ffa380265f43ee9",
+      "title": "Caída de gasolinas reduce precios en Estados Unidos; inflación anual de México vuelve a superar a la de su vecino - Factor energético",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaEg5dm8yU1JiWnZVX2RXZ21EUFJFMEstX3dwbFo3REdlUDdBZWN1QWtrZmxXeWJZaDhWX2hSUDlEMzI1OGxLV05neXYwQ2dLaEV4N2VYeEpQTkk1TTdCTzF3M3dSeTJmcVFLVUx4S1NPNWlFR0wxX1oyaDZNb1lGX3NMLXF2S0tBQVMySDIzdHRXZFhnVmxQOHZZT1dfOWZlQWpfanE1U3AwOXZiUWdoR1hERnBYbGJDTWRQZ3dNWVJyN3p5Y0RhMHZRSnFsZWtJYngxWXlyOE0?oc=5",
+      "source": "Factor energético",
+      "category": "México",
+      "published_at": "2026-12-11T02:58:15Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "c96f9292a46afcb70293ab8d",
@@ -421,6 +977,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T02:40:52Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "12091a584108d4dc099b576f",
+      "title": "Tech leads fresh rout across Asian markets as AI fears grow - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T02:40:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "014fc289ea50bf7b68a01635",
@@ -475,6 +1040,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T01:37:00Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "48596db3639285ec5d19fefb",
+      "title": "Altos Precios del Jitomate Continuarán al Menos hasta Marzo de 2027, Prevé Banxico - N+",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWURxM0Y3UUhFajB3TWxMTDY4ekd5X1BMREFzX0dsYmFwbVdGN3J1QVAxdlRfME0wR0xXY0JRSDhYdWlJX0c2R0hDZTJuS052U1BuUUhLc25WYjBCWlNTamxlN0huOTBWT094SVNsVjFvYzhzaUNDRll0T2I3QW10Z3ZLNVp1R29QUmFzVVFHaDFxbEpvTWdwQWtMWTc2TlVvMEE?oc=5",
+      "source": "N+",
+      "category": "México",
+      "published_at": "2026-12-11T01:37:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "2699fba767e0143cb9a4d2ef",
@@ -567,6 +1141,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "7959044a9968d703209c3800",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-11T00:32:15Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "3ff2d6590091b1ff62f46ecf",
       "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
       "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
@@ -576,6 +1159,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "514e912fe1796439de2dfb63",
+      "title": "La Fed anticipa crecimiento en 2027 y Banxico prevé presión al peso mexicano - Nayarit Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYTk2cEdpcXUxYTBGRUFWYm5FSzRqUnlMQkhRcnZTeEhRU2JMcEItdWlydk9HZ2RWR2NpRDZGbzRlcmlGZGNjamxVcGhBcmxPdS1hZ3NtVUlUVlZOUDEzUmpfYXEzWWZHalFfdDRKNGlYSm9GQ0RpQXpmSGpTOVlGeS1XM3JTT0M0YWJocFUzVkVVbm9JTmVxbUZUSUgyOHhSR3FLY201N1FwcFNzZ1J5RGh0Wlo4d0k?oc=5",
+      "source": "Nayarit Noticias",
+      "category": "México",
+      "published_at": "2026-12-11T00:16:07Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "fc9b8774c2def713147c7cd8",
       "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
       "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
@@ -583,6 +1175,15 @@
       "category": "Mercados",
       "published_at": "2026-12-11T00:16:00Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "ea2670a3cbb0485964a675fb",
+      "title": "Iconic tire maker Bridgestone shuts down 91-year-old business, closes 2 American facilities - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTd3Z2pHN2JRZkYzb2hqMmV2djNXUkJpX1QwQkRkYjJZTGY0T3ZwTTZhaUxhSmNxSDFxc05ZM3RfV0k3VllQLTh5Z2FFclM4bHp1R1RZSVl0QnZsSjBrSl92RVZmZk8yVjRSS0s3NU5YYzF2NEFNS2hTMUhKYWkwMW9aOVQ0VGVTblN3R05BMThRdzZFVDYtWC1PTDQ2ZnRNTXc?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-11T00:13:06Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "ad6958a778aae430218c2913",
@@ -619,6 +1220,15 @@
       "category": "Política",
       "published_at": "2026-12-10T23:51:36Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "bf2abc9760f8d53ee3782a3e",
+      "title": "Tipo de cambio supera los 20 pesos por dólar, su peor nivel en más de un año - Buzos de la noticia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUhENmRfT0h3emJic1R4dkJfbDlmWTVSN2dQQUdiQXB1N3k1NWNfWElWNXpBT1dGYjdBaTdvaHRrSE9pZnJiVkF1VWZBcW9LWGFGSVZlU3ViQ3pNdTBqMHRqdHl6SjFhekNTTzJpS1ZrNzFSVTVaTjdwZFJCNTRLWmI0THFqaGhoSG5FUXBCbTdqSGV6Z0RwVTBDdmNFQzBySkZjNWJlZw?oc=5",
+      "source": "Buzos de la noticia",
+      "category": "México",
+      "published_at": "2026-12-10T23:48:45Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "f5b6b0949869a9c983e1b4cf",
@@ -673,6 +1283,15 @@
       "category": "Política",
       "published_at": "2026-12-10T22:53:34Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "65a6d288f4351302caf2c380",
+      "title": "Peso supera las 20 unidades por dólar: ¿cómo afecta a la economía mexicana? - Imagen Radio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX19iTFMzdnhsRXJZS3Z3WEstemcwMW5wSlNNQmxDbUlzSzBKRFJ1aFREbkdTZS1NeFRVM1hiR2pHNFVPN3c3X1pKQ2JZeGhtUWZ0dXNPZWVCVElrUUlBd1Eyb0V2RGo2ZklTS2JBaGF3NllMMkV0MWpSb3k3VldFYkd3ekpzMkFmYWhJMVFKVnpZYW9QaVpPZHJ4ZkxmQWgwbmlLVVln0gGrAUFVX3lxTE5Mdl9KbVBZYmlMVWN6UUJzdm9UZGlmUDZZSDlBRDk1N3NtbTlqYVRZekkwMmJCTWphRm9lTGZZRDZvMm55TTBJZWdrMlRUZEVxbnVITC12SUJXN2NGcF85TWNMWEtOYzhaTVNrVEp4cmwtTmppZVFvekFVTWFza3hjRWQzSWZGOWF4cFlTTUFtclQzZXdnT1lzWkhnQ3JWRFpWMkxrY2J2dGI0SQ?oc=5",
+      "source": "Imagen Radio",
+      "category": "México",
+      "published_at": "2026-12-10T22:52:39Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "d452306d9d9910cf8fdb9c87",
@@ -954,6 +1573,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "6f7d1ec15d10ca32b3030924",
+      "title": "Estefanía Mercado se reúne con el fiscal Raciel López para reforzar seguridad en Playa del Carmen - Quinta Fuerza",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdjJjanRsY3o2cEtGckFIUEFsRXlLQ2Z6eFltcmkxVFN0UVZxMHRzdEp4eEViRlQ5WndfeHpEeUtHcVZueUtCbkN1LXhPNTFCQXhHZU1DaDlpMXdiQjNWMy1fRzNXVEZSX0JKRDJ2S3ZiT2RlMF83dW5lajJyS0N5azNIRVVxQWxvTk1maHpyTkpyMmxiUENrZTJXWnJvT3dEdEQ2QkxVNWV6OGJOQVJ5dU1QTGVsa21QR1h1azJDV3RRV1dCSDJRQkk5MGVCTmR4b1VWTVFmNmhzQXdza0pIYVRsZHhuczdwa3VMSUhuUjA?oc=5",
+      "source": "Quinta Fuerza",
+      "category": "Política",
+      "published_at": "2026-12-10T20:18:13Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "5d4e2fe4e8a2c2f7aa74ff49",
       "title": "How a Fed Rate Decision Ripples Through Stocks, Bonds and the Dollar - StoneX",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2lzdkdMdUFRRDFjVU10VEVRYkZYNXRmRjU2enhDeVIteDhySlBoZmFObzlhdzJTYWUxVHJrTWd3dGJXUnp4cFpIRmxfZGwxQzhHMEZrbFZWMFpyU3F3b3RTekhoTnNwMHJpNkZ5eC1UVXphY0N0Mld4a21waFJTUko4a2lrbUZmc2UwYV80c1ZHczVpci1HUDQzYmhGaTdZMlU4YjBR?oc=5",
@@ -999,6 +1627,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "7be5489940b4af1cd9116ade",
+      "title": "SanDisk Stocks Fall 4.2% as Storage Names Give Back the Memory Trade - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0s1R0lHU2xnZ0UtWlBydk5LMjE3VDBZclhOM3piREc0c0FGTXBtUGJ3NnJWUmdtYmhuc1RwQjNacGE3eHdyRGFJSHZ1aExZNTFFWW85UUlyWDBEWEZUbkdEUzc3TjR1ajVlRU81UUtDczFNaWY0RUhSRElYcjh5Qk5MdjhJWkNxd09CVWVpUDJiQQ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-10T19:05:34Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "d85e10b47f373ab428ede0f8",
       "title": "The S&P 500 tumbles 2%, and the Dow drops 1,300 points in a near wipeout on Wall Street - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkVQZHB6OE05LVdMWWdISm9GMUktTThoUGllUzJRNXFzUDh4NzZnb0NQUlNUTlRaak4tOFFSaWRaMVFXRllWbE82Tk5QdlJwMVdraEw5QUpNVDBkNnJHZW1nZmx3X2cxai11bXVSRGU3Y0E0RFZ2VDQ3MkVqYUVUNXp6S3E?oc=5",
@@ -1008,6 +1645,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "e301152a2ab4f267463be689",
+      "title": "Fed rate hike exposes Trump's dimming influence over US central bank - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-10T18:41:06Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "d34b472409bbb8d69771aa31",
       "title": "Trump asegura que México ya pagó el muro fronterizo con los aranceles impuestos por Estados Unidos - Por Esto!",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjBYWVBjX2d0U3RRUkVFbmEtYk5XR09hRlR6eU9LYjdmSi1HT0ZldVVJLU9CX3lETG1iTjQ5V1BCZFMzYkxqQVljQUVEdjhtdUlEZXJyWkJvc1RRUjhra1Q0NnZlNzd0bE83OGJ0VmJIa1dHT0k4NnNyZ0hJcHBkVjI4QVlpQzdUYi0ybzA5UXl3QXEtUGZaZ2NLMTg1UkFwd2RLNXR6US1rbThiS3VvX1BmVUVCaXhTMDBVRENiT0pkQVlueElJVEtMV21jVFdr0gHWAUFVX3lxTE9OZ0VJWFpwc3pNS1NVeldEb2IzVllFVlpMY3c1Q2xkLVJwRl92U1hFM2NCUXdEYkhyNmt5dS1xd0dVNmp4YnRCUDY1LWdFT01GV3R0cUllbERjeTkxMHhocFhZMnZraTlRbkZOTmlBZjREMXVhTGZDRHRkeXNyanJOX3RhcUM2WlJDMktSWFR3RExjQlNBSkFnZENLOXhTdmhQYlliN0tsMkQzei1nN2x3VmlTZWF4S1pVenQ4R1IyOGtHRnFYVVhJRGZuZ1NwejN6RHo2MXc?oc=5",
@@ -1015,6 +1661,15 @@
       "category": "Política",
       "published_at": "2026-12-10T18:32:13Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "116f97d60306b83dbce2d29b",
+      "title": "¿Qué le espera a la economía de México en 2027? Estas son las proyecciones - IDC Online",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmphejVqazlmcDZtVk1ZUEI3QmRHSnBJS1cwYk1uRUcxQkRhR0VwaWJUaHBJT090bjNrdk9iLU16b3ZkVGJPZFBVcjhZdnlva3pyUHAzYVE4VG9TSEpyS05vMl9SRHFnb2Z2bkFBMk9mTk1TaDNSWHU3QURNZmhkRU5iQVEyUE9YUkN0S0RDcFQzSmdXMkpEU0Myb01mY3Flb0ZZUUMzdDRxRTBQRW5sZ29mUQ?oc=5",
+      "source": "IDC Online",
+      "category": "México",
+      "published_at": "2026-12-10T18:12:51Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "df0dbffb0b54647d50fec338",
@@ -1042,6 +1697,15 @@
       "category": "Mercados",
       "published_at": "2026-12-10T17:57:55Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "7bb8edbfae4e9c4a01cda2d0",
+      "title": "Inflación en México llega a 3.88%; suben huevo y jitomate - Cadena Noticias",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjRpZURKc3NCQTAzTFJ2MFk0U3JBQkhaSlF0UXZpbnVZTVFxdUhibVBFU3lMX2ZHbTRQOFNPcnZoSzlTYm1LSUdNcW1OQ25sVXhmVDhiUFpRU2pENWpMeXZUa0dEbmVndTAyeXZxS3lMY1hvMVN2U1BnNnZNNUdGS2tlRm1samd1emFyYjgxWm41eGZWYmc?oc=5",
+      "source": "Cadena Noticias",
+      "category": "México",
+      "published_at": "2026-12-10T17:47:23Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "2a0fac884166bf53c921d9a1",
@@ -1089,6 +1753,33 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "eaf120e69da66a82c0992fee",
+      "title": "Rule of 72 Explained: 5 Stocks to Double Your Money in 4 Years - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ29zVXNIR0NMLTNKNUdvaGpiWU9Ed3BWTklGa2hNRTZhSU5waUJ6SDFLOHIxMzJDdkZaUXZnbTFlaXUyTkFOc3MzMzB4Rm1iNmhHSFhuRnJrNi1jSUUyUzJjRVFVaERnaG9XMkFONk5rWFoycFVpdWxfYmNjVVJUemY1QVEydlhleEE4bFRkMmxDVURRUFE?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-10T17:31:12Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "83f27dc8ddc343a261ec2fe7",
+      "title": "I'd Put $1,000 Into Each of These 2 Dividend Stocks in December and Never Sell - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0h6NHBjS1FmMERocDdzVGZ2akt5YThJeklDcS00WFlzZ2VaQzVRbTVVQUNzdzluNE1fakxvWk1zbHRaX1NMQlU0a3JYVDdGN1VCc2pWWDBYazNqODVvelZBSXhuX25tU04xUlYyYUpleWF1aEZITEpsUVRVT3IxUFVDR2ZFZw?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-10T17:20:02Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
+      "id": "b7ef9237f97d910cd7a0907d",
+      "title": "En noviembre, la mayor inflación en cinco años - La Jornada Zacatecas",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fT0V2c3R4bWpDRHg0elRZaDRXdGFPMmF1bFAtMnppWDVfeWdvWi0yTXR2TWtQc05RQ0lZT20yWVdZdDVsQnJ1VU1XNG1BalItbktUZ1piOVg0bVNseGVFY1dHZUIxNXpDY0V6Q1FhWG42SjJaaV9NdjNTY3A?oc=5",
+      "source": "La Jornada Zacatecas",
+      "category": "México",
+      "published_at": "2026-12-10T17:13:42Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "3cc9c157ffebaf248b59a3a2",
       "title": "Dólar presiona a las monedas latinoamericanas en medio de incertidumbre económica y política - La Red 106.1 FM",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWctNXdIWEpYY1JaZEF3QS03dDhHWVczbDNLUVU3THdRWmI0Q1B6YzJEazhXeWRPam1IYVJnMnlYd2RaTERoZWx3X3J5TS0zMHN5N3JGY2FTLUV5Nnl1OXRqYnlkVnF4MTc5UE9zazBHakNRX2IwaDdPdnViZDhXZTJmbXFiMkp4b244WEowVHI3ek0wNUpNQWk4ZU9OUk53LV9JQzlKRlZmUlVKTmhJZ2lvRlpnOFc4NVotSzRxN2xTdw?oc=5",
@@ -1096,6 +1787,15 @@
       "category": "Política",
       "published_at": "2026-12-10T17:11:59Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "b03fae27386a282122ed4ae0",
+      "title": "Inflación presiona a la Canasta Alimentaria en México - Imagen Radio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYklXcXBRTDU1WDAtOThTOUtUYzVVdmZFcW04YThjNmJoTko2eTdmbmdrRF9oTVZoTFFqVWxUQm5leGZsbkd0blg2QlM4a2xCYkZKQ1NhS3I5V3RlVjhMWmxaTjk3TDBCOXNMUlRMY1dLeWtnYVdtdkhpTUxwcGhUUFJxc0NwbnJGOG9odW1R0gGTAUFVX3lxTE1lemZ2R0JLbzR4dkdQTkJ2NW9sU2dHeEhMcEdXVEFxNUFGd0JVX3hvaVEzbVY3cmJ4MUozVTlHcWZYZ1Bza0J4SVVadDVFVHI3a2kyRzdTMXdMM0NaMzF0LXVSeXNwZWNkcmN3U0xsMjhvT21sd1QzM0ZXMng5aTJtSEg2blp3LVhXUFhwUzdNdW5yVQ?oc=5",
+      "source": "Imagen Radio",
+      "category": "México",
+      "published_at": "2026-12-10T17:07:07Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "f69320e665da8a21dd2583df",
@@ -1323,6 +2023,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "dfbb80c1d6bb1ecf161a0438",
+      "title": "Pre-Markets Fall Heavily After Key Economic Data - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYi12MTFmWFpZR3J2X0tMTmdZVkZCMWdPNjdzaEpxRGxSUmhCNmdBM1FQaHJqUExZNHlVZmVuYlo0b01KMDh6SWZtZ0JueFoxVUZyZWFuajZnZE1tMFROTURrUEhoaGJKbWZHOXhLaUwxVkhNQ1FhbmE0S2lRVUlUc0pfTkhCd3FCZndJRHpPUQ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-10T14:29:00Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "afde71e8b61f8122747e4567",
       "title": "Major central banks keep hiking rates, but next year could see some cuts - Reuters",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxGVkFCeGtnZVI2cWY1a1ZMbjgxYUZFVUI5Und3Vy1iWEZxQmRDWFVhaFpZS1BTVUtRSWxFa01RRklaQnhjY1o3UXg5cFVacnhVM1lwVGp1ekk3UE1HY2w0ZkR2RGxvVTFGWVZ2VEltM2VHMjRpb2dKdXdGcExQZkhIcEVGdTN0eGhyY3JsNjNKYVE?oc=5",
@@ -1449,6 +2158,15 @@
       "collected_at": "2026-12-11T06:38:25.493996Z"
     },
     {
+      "id": "af20c32eb3c94836b9e71fa0",
+      "title": "Carlsberg to distribute Diageo's Guinness in nine European markets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTRaamhQdjR6NlVOeVAtaGlQWXZsMThMY3JZMkVXLU82QVlKXzBxNTNoOHpFQ3VnRkt5UE0yQjJ6T2FyMzI5azBaT2N2ZDhFVlV2TlBDTVdnNUMwb1lRNm0tb0pNWUxxaGItTHdON0JqLXBlcXE4eE5GTnBFZnhCM3NwSV9YMmJ5WTNlNmRja3ViSFZXX09xTF9jaG5EVXAxMlpfVkdBV0REQmVLelJzNEZIN2xUYkZuTFE4ZQ?oc=5",
+      "source": "Reuters",
+      "category": "Mercados",
+      "published_at": "2026-12-10T12:55:43Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
+    },
+    {
       "id": "07651f3af1cd69428f1a42b6",
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
       "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
@@ -1501,6 +2219,15 @@
       "category": "Política",
       "published_at": "2026-12-10T12:02:58Z",
       "collected_at": "2026-12-11T06:38:25.493996Z"
+    },
+    {
+      "id": "a79fd4adb4ed338e72dfbb0e",
+      "title": "Banco de México a contracorriente, escribe Pablo Álvarez Icaza Longoria - El Universal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUGRlM1NwamdpcDVKcnVsTUVzbExKdHhob2h0M0FuZzViRVk5WlV1OWxJS2l6Y0N5ZnFkcURzZ3RpRDI4c0ZaSDAxV1NJMWxJQnhlRUthSVhPYjVITC1YNjgzT0hMTmhrWWkxLUpSM3Z6QkhwSWVGNXRSYlFDN1lsNEkxbTRsWmJ3YndRR3p0V2hKeU12V3NKa3QxZHFwLWw2UVpNeg?oc=5",
+      "source": "El Universal",
+      "category": "México",
+      "published_at": "2026-12-10T11:45:18Z",
+      "collected_at": "2026-12-11T11:17:26.975378Z"
     },
     {
       "id": "6d4337fb2f03596483f54bdd",
@@ -1978,735 +2705,6 @@
       "category": "Mercados",
       "published_at": "2026-12-10T06:05:00Z",
       "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "6d587f7c21f5b74432d9f4b7",
-      "title": "Tech stocks dented my pension – should I delay retirement?",
-      "url": "https://moneyweek.com/personal-finance/pensions/tech-stocks-dented-pension-should-i-delay-retirement?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T06:00:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "2f5b746aed3e2f1a3beef385",
-      "title": "Hong Kong Monetary Authority raises interest rate, major banks follow - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDhuNTcwSnhPaEVGVWxUbjRUVlRPa3dZLWFrUDU1MDIyTGdLTXlSWDRGNHhxem9DUnlOSy0wZmpYeUVDemxnSlpOSUZEMEpSY0xWWFBZNEp1M3JEYjJQRHZabTVkdkYyaDVPVTZ0eTdvY25CVHZTeHppRGhCbW5rc3NrdG9QUEl5WVVaOWdZWDN6SHY3elhWZEhyLVo0OVg2eWNIS2kwb1pSQ2JfeHE1ZVFqVWtscDQ?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T05:46:45Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "056841c431bc618416423010",
-      "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeW14ZkJ6MXRxc3JHVE1FdkVZN1YwWTRrYjlRelkxemFmOU1SUnRhX1RzS0M4aEVQNWRrdVVNNFhhTkZMTFlCWmhtWFR2bEdkMkNrajFuY2RYSXVTQWtCdnRfeDNPZXk5b241emQ1RUxxUEJHRm81akl0UTBYaG8?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T05:43:08Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "caed93983b224edfd824d962",
-      "title": "“2026 ha sido bueno para la BMV, pudo haber sido mejor” - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalpFYXFlMm9aUmxPV0NYVklZTFpBZ0VZNnZOZlZES0pNX1l4QnlKY0s4TXFybEtPSDR4LS12RGRHSFNrX01HZHlRU3dyRnhocWN5UjlmRWNnZ25EQll6bWdueGJFTGs5Ym44Qk5yaWU1djJHRXBLM1FKRFBSdk9EeVRRdVdsc3ZKM1AwTFVTaUhGcUoxd0o2UXVDN1hGbkFIQmM5d1dR0gGrAUFVX3lxTE9jdFlzc0JDVEU2SXZCTDlSVUhXXzViZ2JVdnVkTzh2MFpaTTc5UU1mREtyQ19jZWE5NlFUNVhudE9BbWdycDBSWHlaZVVwWjZ0RExzZ0lHbk5nTlZrUERRdzRfTHpqRk96WFpMRExrREp1MkxFeFJ1MGlOWWJUa2RmaG85X2hBcjhManNiZ0pzYUpMVGg4Z19pZllBd2NjdjYyeG1ldlhDWTgyTQ?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T05:26:15Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "d1c39a713a1f9b47d56a5857",
-      "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T05:22:06Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "b23137b0e56decb673fbf29a",
-      "title": "Mapeo del riesgo estratégico de la cadena de suministro - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGYyWkxhWEdWMjBLYTN5empmOFlzTXV1QUtST2toaGhLY1E3cHdzOGx0TXlmQkpjdmJ4R1FBY0dHQnZnN1NmMXp3Nmc3ZXhqSWZkcFQyVnZrUjJ2d2JHa0NVSUlPTjlySDVzZkV2OU9obFNSQXQwVkpyQUtNM3V4SEoyZ1I4Ql8xYjRCdloyYnNxdTZiLTNHTDI0dVQyMzVtdFc4MEtn0gGrAUFVX3lxTE1aOXdvRHRYM25NZnVZSVJnNEhSZEN0b0pfY3VXa2p0UDNjZGNINlk3akQ0ZVlYdTBIR3U4YWdlLXlGbHhONUNvSEhIc2xudTNNZjAxVTVwQ2Z2aTRWalR6Z0hTNTBCU3FabWhub3JqMDR6V3plN081LUNWSWdySXlJUmtqWll2WXZLeWRsQWU2Y0s1MjZRVGVSdVJIVGJNRGgtb3ptTnl5LWl4Zw?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T05:08:54Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "196bac46f9a472676c427be3",
-      "title": "Banxico mantendrá vigilancia sobre la inflación en 2027 y prevé normalización de precios - Debate",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbDUzbHJYSy1XSG9ia2NtV1JNMkFVNFNGZGpvLWlGdE9iaG5SOVlVSmFnLUNTNkhmZmZiRUM1QjRfUzF3QURDWHJHQWhoSTlXOVk1WW9MLXdYS2E1LVU0UlZiRmFoNGhxZ0U5b1lXS1pzVEJKUC1tcUM1aTMzUmo4MmJ2VTJnaEJrWTlwMmx4ZEFMWHFfSk1ieklvenU4RUNLR2UyOVZZQWxhMlhHUldoSng4clNfNlZEUnFWMnFrM0F6NjZNOVJrQlVjaV8wVHpiYjRwZUU5a0hHUQ?oc=5",
-      "source": "Debate",
-      "category": "México",
-      "published_at": "2026-12-10T04:46:58Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "733d7d75e987832055bc6d66",
-      "title": "El petróleo bajó debido al fuerte aumento de las reservas en EU - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMy0yOEZqVzZ2QzRDSTd4dklaNlZ6c2lQbU5KRzhMOG9kZlYzWmx0U2lreEN5dU4ybzhkLUQzcm14bFZjenV3ZEpKTDVtVDVYeFRqaWEtNUhiX3dJSkFfSDNrRFNHNnFtaU1aaU44V0NUSkZIR1VCcnUwbEFoX3R5NmNrcG9zMTJCOVBMWDgySEFXM3ZIQTBLeVB2UWxRWTR4U1I1anhxd9IBrAFBVV95cUxPSFVrX0dpa1otWWVuMGRjSnpNd2dYX1F1aXIxd2x2ZnRSUk1td1dLTHJZZ202bi01X1NaS0h6OTdQNjRHM0l5MmhnYlZXYndQR0JiTTBTVlpXNW9IZTJPYVgtUjdIRjdMbzZjZEp5elJNUmtVLTh4b0MzZEJuWTgxVVhUOUExcnVxUmhfTGlUWUYycFYxMjFXeHdpWFVrbTNnSU9xZFJOUUk0WmtC?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T04:40:36Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "6da547e95c37afc15f4e3848",
-      "title": "Indian shares inch lower after US rate hike; IT declines after recent gains - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T04:33:45Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "cd27fa670d61888d9c349b35",
-      "title": "Dow drops nearly 1,000 points following the latest reminder that inflation remains too high - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXVLa1k1VlIyb25pMUdpRFJDSXZvdzJBYkxYa2xBaWRRQlVjd2V3enVZX1R1WVZTc09FYmMtUC1TZk9jR1pRSWlVZXZQUGFuZ0NJZzVrZVhNRkJNdHBBY0VtZ1piOHNaek9rczBjNkVZMGdiNzZvMGU3X2VZc3BrQkF5M1IyT2RHR3gwZnZSb0J1b0stU3ZoVmUzeERKSnZsbDZR?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-10T04:29:00Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "64e0d5d566f88e7a422f085c",
-      "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T04:24:57Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "fb84c7d7928ea68312a1de47",
-      "title": "La inflación en México llega a 3.88% en noviembre - Mi Punto de Vista",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnJmOG9paXZSSUlsamlxb3lCSkdkdWh0TlBkeVRNbHZJUl9LT0NxWWo3Z3puUTFEeVdVS0NWeEpDck4xVnh0NVFlZ0VOMVN4blZXNkpTc1JVSmlrbDRCVVpiS2dRZjJjdndEQk5NQTlKZ0dPdjEyV2lPOHU1MlBzU0NfdVVXd3A1cDZ3?oc=5",
-      "source": "Mi Punto de Vista",
-      "category": "México",
-      "published_at": "2026-12-10T04:12:18Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "5f222fe366b789c8ac38b4f7",
-      "title": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T04:10:51Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "fc807b39df09c735f00ded80",
-      "title": "Nscale funding squeeze halts work on giant US data center",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T04:04:14Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "c7ce0d86145312520926e051",
-      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T03:56:49Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "37e200c1610d24fd242f8c42",
-      "title": "Las posibles alzas de Fed endurecerán recortes a Banxico en 2027: Banamex - Imagen Radio",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFc4ZVBlaDZMY01uMFZWV19uQzZvTV8tMzlRZGt2MTdPLWJ6ekJiN2tldGtFRTgwNXB2aE9GZmNXTjEyX3BwNnhXX2d2bU80ZUNiZmZNMUpSYUtCTlN2cG45U25OVDUtdlJnUUI4QVZMcnBDbUlWUjgxTE1abmZ4eU5YSkNiWHJYb3I5Q3RQYVg0Q0x6eG5PQmJrVG1aenZMaFHSAacBQVVfeXFMUGVjMW9Ja2hBRnlkYVktVlFTWUtsRUdobXpTcTR3Y1NObHJDNlRCZFVVZDQ5eGRXemltQjVQMkU0bl9KNDRXZlpOLVlZa2FUYnByMzRGd0NIS1AyMEx3QzVwckdUb0VubkZ1OW53dEdKOV94eTdEYm1EcktDSjAxYl9Icm9LUE5feVZnNWhET2xvUlVDUEVjSFFTWFN4OENyTlF6a2tRLTQ?oc=5",
-      "source": "Imagen Radio",
-      "category": "México",
-      "published_at": "2026-12-10T03:36:57Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "f6414c353cae0ed4713536dd",
-      "title": "Gobierno de Delfina Gómez logra respaldo unánime del Congreso al Paquete Fiscal 2027; aumenta 7% recursos para programas sociales - El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcnd6RTdaR2FnMU5NalVDcmRLX1Y0TDhjV3Vqb3Y1eWo1YUFDY3VkWmlvVDUwdmpsb2l6SVdNZkdCU3pCU0RiMDltS3NZVGJ4Zk8wZkhlaDNUb0hrRm05TnpnTnhRMUstQjNNUG5kM1hsTm1jRGhiNWRfMjM3ZDBDOFZ1b204cUh6aldES0UwUXhjZGtZZ0ZfT1VGampaV0dzMTRKdXBOMGJONUdMUmNVSnVQNDQ0N3hBMEJJd2RWSkpNOU93djd5TWVHU0FuMWhpNmJ2amZNLV9kUGc3X0pEdnFKdzZHajRyQ01UaDRMeDV1SFhjci1sVGNXOXFQQdIBkgJBVV95cUxOcUM1UGZEeUpvVEtQcXRTVlhOX18wUThEcTVLTXFrUUtsdDlDcmlTNlVOSWZQVUpIZi1oMkV0d0EzbFd4SExxUWxwTnp2N1doUnF4TkRmNjZZdm05d1FaVXlLMTZHS0tCUnpjVmdYczVsVmVQVHE0X3NydVBuZTdycWNMMnFJS3ZxdTJrakZSejBIajJVcmk0R3pJc1p6aVlweWFrNW5yeXBBSXNCeHA5eTZ2cEUzek80UmdKbVpFT25NR3FqMVp6aE1FLThnZ1ZlZ3h3Y05QdVo0UDJkUXh5RmEteFJZcGhjdVVqU1JEcXFOZ3RaQk1hdlpyaGJJc2UtaUZjQkIydGNiZ0NwRDRXVWlR?oc=5",
-      "source": "El Universal",
-      "category": "Política",
-      "published_at": "2026-12-10T03:36:36Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "d714e12349a9a25cffba2121",
-      "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T03:36:01Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "79b34b751ba2f83497876de6",
-      "title": "What a Fed rate hike means for your mortgage, car loan and credit cards - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2J1el8ybWFwZmFhV0VRNUIzTDRvem1DX1FIZFNjYy1FODJXZEpsWTM5OGY2OW5UeXpMWlo4Q1dRNkRRV0pVMVY2N1hYdEJ0aDNjV3RNMThlbVYzUlZmajBiOWIzZFRkYjNZVHMwSV8zaktFcXNIajV6YmIwMlpDYnJGT09aRmNmd2YtWjZhalY4ZHYxbE5lRXlXSWtPZzlXOHl0NmlCNm9sMkRvZERuR1RR?oc=5",
-      "source": "The Washington Post",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T03:31:43Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "9caca81e2a823b1b150865b5",
-      "title": "Wall Street con pocos cambios al anuncio de la Fed - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnVyUUVaTXlMOGZEcjFJelhSZmFZcWRyWEtHaFh6cUJvN3RJRWNObFhVdW9MNWpJQ1NUMElRV0FqeFpBWjlDaGtjazBFNDVEQWdUazNaS2g2c2U2aGJBTjNJVUI5Mm5rdi02NHBkOGMxdmRYQ1Z5TkUxWWEzNjNfR0RpY09WVG9YNmRsQTlrcE4xTFFFNkRDTkVESWRzSGxj0gGmAUFVX3lxTE9Sa2p1S19icHJlYU5TZk5HRm5tSGlqNS1zdDFvdldkb3dzNWZRRHVWMFdoZGxIVFoyXzk5WkdISURoZDljdk0xcUZ2MUZJZmNZYm1HdXo4a3JxaGxkSE8xYXdxRFpuSXc4TFB4NTBkTVJmRE5kam1xNk94WjVHMExrd1VSVWVYUEJocnRwemtITzBPd21CSUlKM21hQkEtcmdCNW50QXc?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T03:27:53Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "015b60012a56091680a5587d",
-      "title": "El oro alcanzó su nivel más alto en tres semanas, luego de la decisión de la Fed - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTTNpSm1lZVctU0xoWEthVm8ySVpTN05kOXhfX29sV19LSHN4a2xFeURhVUlEOHk5c19tYVVGM29Cei12VEdoR3psWE80a1BzSmx4cWh1SGE4ZzZKWVMxTF9IcEFkOEhYeVFyaEtyVERrV2FCNEdEZUR2X01qM3p3cGVGeExoWXpoeXU2QXJ0UVY4bmRpSXhaYV8tcGVLVHE2ZzhtTlRCbXhTdnlsTHJHdnJrTEtzcVHSAbwBQVVfeXFMTlpnbmxKc0dKbEdPNDRESEl3NGktLWQzTEI2dkxocUhCZ0c5WHc5V1hXeWlUWlpnMUltV213M2hVRzluSERrYXJLWjl6SGctTTg5WVd2SVlNdkwwRTNDYVBQTTZadi03Yk1JaXd1OURQazNFU3JxTHJteFFKaUU4U0FFRHo0eFB1Yk4tNmF3cWQzSFRUUnh1eTRFUTgxWnRYNFlqa0FRR1Y2Yk93bmx0bjlTX05jS094UzBldHI?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T03:26:01Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "338b70077fdeb294ce7e0b0d",
-      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-      "source": "CNBC / Politics",
-      "category": "Política",
-      "published_at": "2026-12-10T03:25:23Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "8306b5f08bdba005dd885bf1",
-      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T03:24:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "aa4f3c6de5cd94780e4d0890",
-      "title": "PRI destaca seguridad y apoyo a municipios en Paquete Fiscal 2027: Elías Rescala - MILENIO",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjl6Slk1MkE4LWVla2tDVU5VMU40a3MzT0NTeGlGcFJudXd5NzFydEN5RmNoZy1RVXEzOXp6TTA4amFkRy1oajFGUUQ1SlAtdHhEeTc3ZEVuamF0WF95WWxGYUFUOHdKbkFUcHJRcTB3WV9yYXJmcGpRXzZiQ2tTYVB1cnJnT2tYVHBkWjEtbVZENklrNnB5a1E2SzJOYkHSAZ8BQVVfeXFMTVVfaUp4cTBTa2g3Tk13VkNKOWlyRVVJbFhhYlJPY2ZPZ1VNV2xYYk1xY2JtODBpM3JBbVVkT2d1V21vRUJ1bmMxWlRQaXBuZ3EtNUlNWUZOY29KY2gyVktqTVZCd1lOQm44ZTZsUlpDNXlhdW82aDhCQ1VNTFF0WGV3b3RIRFQzWkVUTC1XNG5QVnViS3RsR1JNaE5abmtn?oc=5",
-      "source": "MILENIO",
-      "category": "Política",
-      "published_at": "2026-12-10T03:19:00Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "fb3f1d32c174a2c3a3f0f566",
-      "title": "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
-      "url": "https://247wallst.com/investing/2026/12/09/a-new-cyclical-bull-just-started-morgan-stanleys-mike-wilson-just-said-heres-how-the-last-35-bounces-like-this-one-ended-for-a-67-year-olds-1-million-in-an-index-fund/?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T03:13:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "6b78d2cadffeff3d3b1d5e4c",
-      "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-      "url": "https://beincrypto.com/asian-stocks-rise-us-futures-fall/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T03:05:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "6c2b13ef1b6d1b4f4d374a89",
-      "title": "Fed raises rates again, defying Trump’s demand for a cut - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
-      "source": "The Washington Post",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T02:44:08Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "bacb6a7a516a4c5fa122e142",
-      "title": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
-      "url": "https://www.fool.com/investing/2026/12/09/the-s-and-p-500-has-fallen-2-decembers-in-a-row-a-third-would-be-a-first/?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T02:41:02Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "0bebb9fba96e64db52003a0c",
-      "title": "AmSoc llama a preservar la competitividad industrial de México ante efectos de resolución sobre IVA en la industria exportadora - Edomex Al Día",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeDhfaVpCMzV1THJ3aGd6VUNTdzA2T2tpbURfU1lmdDMyQkFVSXJZc3NGS1liSk9wSUV0SEZHYm15UlllT1FEZXFxQXFrQjA0ajd1c3BDR2hQeUpqdzJQT2EzSWJUckR5dGwxZmpiNFVQRUFEY18zQTEycl9rMURWSG9JZUJzSmFkMWhMX1JHTEhIQ0xDWmlMZlJaNW9SdmZaRkdjbkVIdGd4QTZyMURwR1V5SHl4b3pVZzUxSFNQSFVPUldVdElpcURZZmhiWXg5VHNIZG0zN0JOWWd2YjdCcl9NdzJsM3c?oc=5",
-      "source": "Edomex Al Día",
-      "category": "Política",
-      "published_at": "2026-12-10T02:34:30Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "3562ac98930b97f92dc8ac23",
-      "title": "Asian stocks lifted by Fed rate optimism after latest hike",
-      "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T02:33:04Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "23b70c68b8be2b2fb979ae9f",
-      "title": "Logra Gobierno de Delfina Gómez respaldo unánime del Congreso al Paquete Fiscal 2027; aumenta 7% recursos para programas sociales, sin nueva deuda - Imagen Radio",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbkp2NmR6ZXBmRXJDWTFCenQwVnZ3bzFYd0Z1dll0eDhTb19zRHhBaFc5dUg0M01CZW9FSWhvdmhXUjJSNDlLYmpMclgwd3JETTRtbFdUc0t5WjJaN0YxU0NySVpEX1BCdVR6UFZiVHRnTmQ5dXhYUG5jSnl1bWxCb1lTOE4xbURPMzRQMU83WmU1d3FndXdnd24wVFlEcUdWZjVZWVZyMGd0TlJfTTZKUERpeVNPU1RCTmZrSHBHdTJ0VW04eEpiZ0tLZEJNYU5QNmZSQzJGV1djblRNc1pnc2hfZnpBc3diSlNuQlNrTHdORkZtREdvWWZVYnJFc3BBS0VB0gGIAkFVX3lxTE9UV2I4cHQ0VURnUU1jZ3VUM2xxeHZBUVdaQUlBanpqSkt4MGhSSUtEb2h4bnQ2ZGtmNkZmaF9leGZvdnd4RUl3dHF4RkNSQVRRY2VvcFJBSXgwWXBFUUdEQU1KaDFkRFVhUTVsS3BMbFVxeWxBRE9UM3pvWkJOeVFNbzNUejVvbTJEMGdxWVpieGtqWGRKUWw0amtldkVNWW8wcFFHMTNnN0luOEV4cjgtQ0FNbUtpbTZ4VEk4X0UyYzZPM1hBRUplU1YyMFpFbjZxUkgzZUxBTmtXazFZOXBnWGFkdko3c0p5NHFLQWxSczZoR1A5VnJDSDNsa2pPU3VxeGZkSFV2Xw?oc=5",
-      "source": "Imagen Radio",
-      "category": "Política",
-      "published_at": "2026-12-10T02:29:54Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "dbc7654732a0e757f3add05d",
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "source": "Reuters",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T02:27:33Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "40dbd792d3b12d2dccb1fd6e",
-      "title": "Fed Raises Rates Again and Plans for More - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
-      "source": "The New York Times",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T02:18:08Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "4fc762617f1d01e816f8b98b",
-      "title": "Rupee buoyed by flows, retreat in US yields despite hawkish Fed - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnhIOEJPeTNHTHFoZ2FqYmROVC01ZE5lMnBMRV8xQzZCX2JzU2VjZ3hvMkxVRjNzQ3hNX3YxNDItNkprTGRIeHl0WUJCS3htVGlnaEVYc3p1Szc3QjZNRUVRb3k3QUpIdDRUWjdYOHZVMkNkUGdoa0VTT1p0YTdPSVNYd2NjWkxXYlFUaTREQXBjUEZiaUZGOU9YSWNFOHVHaEpfaVJPNUMxSXM?oc=5",
-      "source": "Reuters",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T02:17:22Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "26832fa7128a0a0607c50889",
-      "title": "S&P reafirma la calificación crediticia de México, pero mantiene perspectiva negativa - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSDVNdXNUTHoyUDhIVUtkS2V0NmlselJNUkotZERfMHRZSkhsbm1iYndFeXpJTW1KVXJncmhkYTVoejlhQTdLdVJUT2xDLTJIMjFXVzU2VkwzczNwSENTTm5MUmJrSExNOFZlUno0RFdLb1l3cHlZVDhiNWJ1anM2WWwwY1VrbE92TWQxVGpXVG9VMGU1YXMxY2tDM29QQ3lxSmN6NjRDY1ZydGtaN01xM19PNTd3OVF0dHBkUElPN0F2NW1wemh0R2h6ZS1fUF9pRmRZRFdB0gHWAUFVX3lxTE5INU11c1RMejJQOEhVS2RLZXQ2aWx6Uk1SSi1kRF8wdFlKSGxubWJid0V5eklNbUpVcmdyaGRhNWh6OWFBN0t1UlRPbEMtMkgyMVdXNTZWTDNzM3BIQ1NObkxSYmtITE04VmVSejREV0tvWXdweVlUOGI1YnVqczZZbDBjVWtsT3ZNZDFUaldUb1UwZTVhczFja0Mzb1BDeXFKY3o2NENjVnJ0a1o3TXEzX081N3c5UXR0cGRQSU83QXY1bXB6aHRHaHplLV9QX2lGZFlEV0E?oc=5",
-      "source": "El Economista",
-      "category": "Política",
-      "published_at": "2026-12-10T02:16:50Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "4a5d161f7d9b4ea3a533a16b",
-      "title": "Citi prevé que México supere el crecimiento promedio latinoamericano en 2027 - Plaza de Armas | Querétaro",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFEzMlBabGw5eFgwTU5nLWY0UTNpTU1KNmJ1QkZQQnRyeWNJZVNqS1VlS1o1UENPcWgzeDM0OEdHUE9oam9WV2NDNUwxSGtyLUd6VEJLSGVWWUFVbjNpOVMtb1haUC1lQ3FFQWdwLUtVNkl6VjdRdGRJVEdKWjdkZ0d5NW1QcUw3MXlfS1FmNkJnQnJ6LS0yY3NzZnJ6T0dRa2E0aHBqNHA?oc=5",
-      "source": "Plaza de Armas | Querétaro",
-      "category": "México",
-      "published_at": "2026-12-10T02:15:51Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "61ad67c310a583ac851f744f",
-      "title": "Tres nuevos beneficios fiscales en el Edomex - - AD Noticias",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwa0Niekk5cVRncDlzZ09BY0JRaWx6Y1NPaFhUZ2xyOWY1R0hMRF9MTFhoNUlUVWpaWllneVVCdU5hWW9neVBXb09adWpMbzJsRlJjbkk5VW9vYWJ4Vl8tQlFndU5LVjZvSVd3dXFn?oc=5",
-      "source": "AD Noticias",
-      "category": "Política",
-      "published_at": "2026-12-10T02:08:29Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "844da82a870d6de2940f039d",
-      "title": "Economía de CDMX crecerá hasta 2.5% en el 2026, por encima del promedio nacional: Canaco - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSENWTzgtWE9BVFd1eV8zdFZTSHIwZDYxdHpPTDJsblZoaUFVTGlqZzZVajQ4Um1xejlTWWVPdGRiMUdnSURrRktNMVRLQ3hzRFo1R1Yzd0otQVV1cFNBUlBhZUxTTU40d2NPZ0Z0ODIzcjBVclo2S3pWNWVLOElhSmtzaDdpcE5Pb1JRdVpndTNhNzBjTGRIdUZXRmJnOHV6cWRXYzBOajF1TTM4M21nN25ETElRdG5UOHhHbkNqczPSAcYBQVVfeXFMTmJFN1lJbEhYOUVKN2h3TW83bmQ1UGV3d3JIVWZoY2xneHRhc2tUVEQ2cUpjaU9zMUVxWjAxT3F2Rmt2N2pXMGd3d0E1UEhyV1d3NE5obU9aVTRWSXRWWEJsYTNTbk5KVFE3UEhKTzV5SU5KMFA2YkVYZGtIVG5IOFdqTjV5X21xLXk0eFZrUVBMVXNGSHRzWWQ0R0hzTF91cGx5WjhtRTRpbHE1eFdxXzVOODR5UW0yX19iM1pkNS11Q3VrSFd3?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T02:04:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "5b4fa8db30572f09ec00a6ae",
-      "title": "Investors are bailing on Marvell, but its CEO isn't",
-      "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T02:03:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "b8ca3365360d4640ac6cc235",
-      "title": "Congreso etiqueta 200 mdp para combatir extorsión en Edomex - Milenio",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZkc1a3U2bUdPNmgySEhHX2poT25YT3ZIbEpRSDdMd2syemxnd0YyV1BRcDB6X3ppNjhCT1lvdW51WGdZZi1kaGdUVnJySE13cjZaX3VkcnlQbUNHWlVvamVKMVFTLXZ4RW5sZWcwTkJPdmY0TXhiZ08ydWVBU2dKaFZ3LXhqXzlUYnVKSTVyejBzS0Fpd3RhUURqbEvSAZwBQVVfeXFMT3R0b3NiMW1nT0pySE1PWkY0Wm01SGVWdlRqUEIyUWVVSnVsWFhpUjZOVG1UYV9VWFVFT2xPNFBHSjhHdXU0S3M1RDNPUG5zMm1KM0V5OVExT0djX3JybTZPLXBHUEM1aDlIeFZTdUR4NDhGcmRiOTEyYWU1cGZlLVc5MklJX2hoZzVjaWtHdXd1bU5uSGxFdER3UVZF?oc=5",
-      "source": "Milenio",
-      "category": "Política",
-      "published_at": "2026-12-10T02:03:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "f98c9b69c6699a198e367388",
-      "title": "Banxico atenta a implicaciones de la reforma de seguros médicos sobre la inflación; espera versión final - El Universal",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVWFXaVRmV2d0eTBRdTNlNXdjR1lmLS1hSWZhcmpMVUZZMk9LX0xCUkFKelBvOVMtdE9MZTl1dHY5RFBWdEU5SW1IY09jSGdGR3FLdEt6SDNWVktmSks3dTNvQzkxZ2RwSzlGcFk3eGFUeVIxTDBtNkwtbWJRQUtYNEZfUC00SnBaNlpsVC0zVWJkUmhVdm9BeUlLRzhocjdZX2tCS2xHOXVTNWZiYnZ2ZDBQQm5paGd1NW44cTFzNHhzcUtSZWw2OXJSOHctN3cxRkNrS2VnSUJQMFk?oc=5",
-      "source": "El Universal",
-      "category": "México",
-      "published_at": "2026-12-10T02:00:34Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "56fd7cea18d128bd93527a2c",
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-10T02:00:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "952dc00bc6586d1936847000",
-      "title": "Five Things to Watch in Fixed-Income Markets in 2027 - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RQZXlXbzVMZnA5c0d1UzF6R2V1aHNGRWFsQjg4YlNfY1pTMEYxVWc2NjlEUHBndzlaZ0V1WmdnRnl3bG1FRXBlNTlQYlNNYXdhcjhhLVhXbUsxcnV5VjI4cHY4bWM5ejRLcy1FUVJScVpELW9LYUp0bmJzdmhGX3dtV1lUd3RGUThxOXJ1aWVkS0g3NjVLUm9UVG5mTE5xTmQxUlRlRWlqVlVJM2VnNmJiYWI2ZC1YbFA3Qm9yelRFSEk?oc=5",
-      "source": "CME Group",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T01:51:10Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "d748ccfb5c0f50831a228f06",
-      "title": "El fiscal general confirma la visita del director del FBI a Rusia para abordar ciberseguridad y antiterrorismo - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSnljc3IyYU8tMFNlNHJQTEw4QnNUUjh6OUVmVjhtWU5WZDA2TkpWUFNZRkdRbHRUNHNFaFg4S2YxVXJhWHlRY1FFVmlBNXhmZXgzQ0hhWVhCclhCMEQ5ajEyTmtSZThrRzRoeWFXZ0RaaDJmX0NqazVScjMxdXdGTTNOX0ltZjd3OUMtVmlzZjhYOUhBVG91S2NPLV8wVmd5OUcxZG9tWFRkWE1IQWxvQ0VZQm5yYzl0OXlWSXhQMkpuWVk1ZUlOci1ueU0zbTgwOF96b1pySUh3REo3eXUyY1RraEZ0NmhqWFRsSm94blJrQdIB8gFBVV95cUxPSnljc3IyYU8tMFNlNHJQTEw4QnNUUjh6OUVmVjhtWU5WZDA2TkpWUFNZRkdRbHRUNHNFaFg4S2YxVXJhWHlRY1FFVmlBNXhmZXgzQ0hhWVhCclhCMEQ5ajEyTmtSZThrRzRoeWFXZ0RaaDJmX0NqazVScjMxdXdGTTNOX0ltZjd3OUMtVmlzZjhYOUhBVG91S2NPLV8wVmd5OUcxZG9tWFRkWE1IQWxvQ0VZQm5yYzl0OXlWSXhQMkpuWVk1ZUlOci1ueU0zbTgwOF96b1pySUh3REo3eXUyY1RraEZ0NmhqWFRsSm94blJrQQ?oc=5",
-      "source": "El Economista",
-      "category": "Política",
-      "published_at": "2026-12-10T01:49:21Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "5391edf3a69dedcfaa1f07e4",
-      "title": "El fiscal general confirma la visita del director del FBI a Rusia para abordar ciberseguridad y antiterrorismo - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQlBpai1ZMElKR1BXUU9KSjZYLXpXQlBXOHdhZE05WXVBbzc4MHhoT25kUzB0eElOTVNZS3RIUFlMQnZGcjQyb0dQazVEOS15dTBzMmp5WmtUWE9mNXVuaEV3ekc5aTBjbF90b0ppbEpuWnFaRDlTeEpFMTNFVmlaUldfSFFyUFBNbElCZ2E2d3REcExmdXJfdVFPaDRwcVpsZjFRSWJ1Y25nUkgwb25tcUhWbUk3SS04bUtwaUkzQTRjRXdVU01RM05DUWZ6RDhRUm5Iakg2LUR1NzBTVDAzLTNBTHZIZVh0dUp5U9IB8gFBVV95cUxPSnljc3IyYU8tMFNlNHJQTEw4QnNUUjh6OUVmVjhtWU5WZDA2TkpWUFNZRkdRbHRUNHNFaFg4S2YxVXJhWHlRY1FFVmlBNXhmZXgzQ0hhWVhCclhCMEQ5ajEyTmtSZThrRzRoeWFXZ0RaaDJmX0NqazVScjMxdXdGTTNOX0ltZjd3OUMtVmlzZjhYOUhBVG91S2NPLV8wVmd5OUcxZG9tWFRkWE1IQWxvQ0VZQm5yYzl0OXlWSXhQMkpuWVk1ZUlOci1ueU0zbTgwOF96b1pySUh3REo3eXUyY1RraEZ0NmhqWFRsSm94blJrQQ?oc=5",
-      "source": "El Economista",
-      "category": "Política",
-      "published_at": "2026-12-10T01:49:21Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "45221d4ea7fe25e483549d60",
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:45:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "c35356f6eac5f2e13d304bd1",
-      "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T01:41:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "58f6773d0bca7b51cd8de450",
-      "title": "Ratifica S&P calificaciones crediticias de México con perspectiva negativa - El Financiero",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXVpaTZVbXk2aU9mWm9QY1d4bUhfS3RJRnRQM1BnS29SSFZvN2pFTlIxTVExdkkxQm1vQm9IUlBZVkNfU1l2OHFIQnlDVFdNbUxkel9VUmt1ZFpaZFB2Tlo2eldKNnpWMVRWV0ZNNFRrczZtNDdWd09oVnFrU3dGX1Y3MDdVX3Q0bGdsdWhGbV9GQUJST1VobGx2dkphZVlvckRzNVdMZ3R5dWxzU0JzdFlveTZuRDFKcUFVZW5lQ21fTmdC?oc=5",
-      "source": "El Financiero",
-      "category": "Política",
-      "published_at": "2026-12-10T01:41:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "3f50c7a427e93147b11cfe82",
-      "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T01:28:20Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "5a206ad1bb43101e8b368866",
-      "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:28:19Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "39c10f13dff76ac7d6143b2a",
-      "title": "S&P ratifica calificación crediticia de México, pero advierte riesgo de recorte por déficit fiscal y mayor deuda - EL CEO",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUVydS12YzNvdUhCeUprZXdURHVwMEI1R1NSQzl5Yk9BbVhTZmN4TVZCbXhHck9ESXI4ZnV3RUpfaktFd2l4dGFLak1rX0VSdHRFTTJzb2ZWd1kyd0w5SUZZelVIcXViQXN0eXdHVGdUWThHT2VvVzZpdjJaeXNIMU9PZ3dvdFhvSGZSQ3RTQ1RRdUdnb095aVZyR2NNc0pjVXNpS19EMjNsa29MWGJvNk92S19kVjN3SU5TdjFoOHpYOHlGNS1QT1JNdUFULXg4ekpNQw?oc=5",
-      "source": "EL CEO",
-      "category": "Política",
-      "published_at": "2026-12-10T01:27:18Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "c08f27bd38f0fba55e9c60f7",
-      "title": "Banxico impulsa la digitalización financiera y destaca fortaleza del sistema bancario mexicano ante riesgos globales - ContraRéplica",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY0ZETlRpQVQ5RWRsVW9yWkQ2dUxIcXhsN2JuWF8xc0dqRnQ0YmVwQkN3TVFHYjJxZlV6Nl9fdmhzR28wU2VUTFA4V0ZZdDlRQTJGZUdjTnFqTDNlYjIyZ2lHMEZTV2FrQmJiVVpET3pYVmtvakdYUWRuZUJjeS11OUhneXk3ZGNpQ1JCVVV4dlN0aHZHcEZSVkROcjMxQS1zblBCVkRmS3FJbW1pN1UyS256a245OTQxWkRZdjdtUjBrUzJoZTRGMlVIQUNYSzZyUW5tTGszMjZVSUx0UzlkVlU2YlRaTkZPbmJFUnZXRVFQTE0?oc=5",
-      "source": "ContraRéplica",
-      "category": "México",
-      "published_at": "2026-12-10T01:19:50Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "db514fea705d00ce07c83d9c",
-      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-      "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:17:45Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "de8c6023b056ddf3e564af36",
-      "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:17:06Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "a1a1e3f192105a4840a4a6de",
-      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:16:36Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "e8d575f38296af33689ac5b2",
-      "title": "¿Qué subió más de precio en México? Los gastos que también resintieron la inflación - Reporte Indigo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmU1MWRrV0h3aXRKRl9zYXZTal9fOW9adzdWcElVOUJ6RnFIWkRqTmtFMTlBM29ZbHhUbWFPUTJYNmQxQWtTSlRUbE9EMU5FU2lkLVZUX3hZeVpiTGtWWXZ3dTR4VVVtTGxhVm05Ui1yZnZUbTJ6RUVULWozUk5adTZXRWNXcXk0VlNTUHBBcVF2T2xTM0t5UVlRbmdOSmt5NERzSkloNHNaUlBDUEctZU1ZcXUyZHgtU01sQktOVHQ1YjBLVU1HWTRaTW9kajJoeEhfcE53?oc=5",
-      "source": "Reporte Indigo",
-      "category": "México",
-      "published_at": "2026-12-10T01:16:35Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "2bb08d0ba470a3395a46709e",
-      "title": "Logra Gobierno de Delfina Gómez respaldo unánime del Congreso al Paquete Fiscal 2027; aumenta 7% recursos para programas sociales, sin nueva deuda - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPLVZONU5lZ0NtX0xNVEtjdFY5dFlGTldSUVNvQnBNV1VPSHczdUNxanlERXJ2VUhyR18wZ21GbEk3dEs5dGUyQUVPUmxHUjlST194RDVTUWpORzJEa3ZEUmtHTUQ4MHQ5bEdJNHg1b2k3dllxMzFFMmduQjctOHlhelZUaFE0UFdRX1k1VERXSGRkcVl1WmdlcGsyWkRDR1l2b2JzTFlRazBPVXNjOWZ1Yy1jeTBPWEdpQ3h3ZnpPS0VYZjhoTU9heEU5cWFFZ2hLME8zd2Q0ZFhST2M0ekZXekk5R1dzbUhMMW9ueGNLdjBuZ0lKNDVaZTc1NlN2QjFMY3NLTDVvZ2lSX1pZXzIySHRDS1HSAZoCQVVfeXFMT0J2WUZfMEJmMC03OUpiQkR5Uzd5eGpfWUVraWlQbDZ6RzFDQXp3QnVOVnVZOVhSQi1ZMHZTck9NLTlpUGU4Q3Q5aFFWbUt5b1lLdkJDUXR3bVd6a0RoSEY2TUxGZHF1VlJDSzJ5OGtsQ1BIbGUxckFIcEp6cU8zX3g4OU04TG81UU9zNnM1Yk56RER1SktYZDV5SmlwYXA2czdxZ29UZEJDRUdNNktpYTkwbVlTblkyTVZhRlBUdTdUel81Z2RPYjBQdkJMdmw0VGVWR2xWallfLUFmVzJySFg1UExEeVJaMXZQeFBRSEFwRXJLckwzaThWZ3FTNW5ZTlBHTUNISnBmS2ZUemMxcjI0VU5NbXJZT0pR?oc=5",
-      "source": "El Economista",
-      "category": "Política",
-      "published_at": "2026-12-10T01:13:50Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "06e57d56af813acb91bee7af",
-      "title": "Hacienda presume que Standard and Poor’s ratificó la calificación crediticia de México y mejoró la perspectiva económica - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOVRYTHpXWUE0a01ma3NRclI0dFhrTVd6U0NLZUlDSUNyUDAxdjN3b21YYVlJUkQtOHQtTDBtY3o2OVZGb0RhT3gzZjlsSVFGYUJ4bUdQS1ZYR2w5QW52OTVWNzlSTFhsR3E4VmtUZ0J4eGhqcjBmb3V4d2ZOUnlwU1BZTXdXWWE3VW50QS1WTDhIbEpHR3VJTF9QejI0WXFxbTBZeW1nb25lMG5rUTVKYzZJYkFYSG9VLWhVYk1zUWRPelJoU0FpbloyWmswVXVfbFdsTmljYjI2MlpoT21BV2FTRndJdEFHWGFhZnU5WThxMHF10gGPAkFVX3lxTE5MSVJUU3JWZ3UweHBERmpYSDNZYk9OQkFmLXJ2ME5DRjJQVng0YVlwT2F3OUw4eURldGFQYzBhdjhRTkFWNENoV1RHRnItMGRmOWlPRHplU2Z0a2R6ckt0VTFuQnVXcnhfR0VIb0RBU3ZrTGlHVFFRd1lDNEFJUFBuVHJkcWhpWGREbmhTOTd4Y1EwU1NhWjF0LUhRemEtSGhVMVpGSktoN1lLNEZiaURGaVNLWHpPeDFzUGFCT1FTbFZPR0w0a0gycHZFT2wxZG0weF9jTFZ5TFlYMlpTSm9Va0RTaU13cWJuVV9nUElrVnl1NHQ5SXN2UUk3RTM5MHBid0Vxa1dsb2hNSWY5cVk?oc=5",
-      "source": "Infobae",
-      "category": "Política",
-      "published_at": "2026-12-10T01:09:00Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "790b90ca16dbb5573e79926b",
-      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:05:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "5abfbf12665bd778be1ad95c",
-      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:04:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "8e81f5b12a8d897db41117e0",
-      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:03:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "57d5487d7f4853b02c4f550a",
-      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-      "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:02:02Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "c5de7a37804930027db77f41",
-      "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-      "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:02:02Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "90e976a5a553e64c56b8c44a",
-      "title": "1 Reason Cloudflare Stock Could Outperform in 2027",
-      "url": "https://www.fool.com/investing/2026/12/09/1-reason-cloudflare-stock-could-outperform-in-2027/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T01:02:02Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "74c3585f05a9d7f42f934a24",
-      "title": "Review & Preview: Hawkish Hike",
-      "url": "https://finance.yahoo.com/m/650c0912-ef0e-3f66-b2be-d4066b29cd53/review-%26-preview%3A-hawkish-hike.html?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T00:55:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "9473240cd015700ae8aab5b3",
-      "title": "Banxico impulsa transición a pagos digitales para desplazar el efectivo - Fortuna y Poder",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzl3S01KRURSZ3ZPeW4wV2tSZ1c0TElsTTA2Ul9EQURUZ3J5OEFzLXRNR0prcFpqVFlCV3ZZaHNLWnF3cWNWeXlsMlpTY25NZjVENHNyT3Y0aXc0eWV4V2gxRlVDUzBkSVNybEdsbXlCLWJnY04wQ1Mzc3d4VVZYRnFZT002d0lVaHZra2ZMNk1fMlJOYlNEdHRvS3B2ekNWT0Nma0VBS0Z0UQ?oc=5",
-      "source": "Fortuna y Poder",
-      "category": "México",
-      "published_at": "2026-12-10T00:52:37Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "569cae92d4b5fdc28921e08d",
-      "title": "Fed anticipa hasta tres alzas en 2027 y estrecha margen a Banxico: Banamex - Imagen Radio",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ0RfSTR0Y0J2cVQ3VGVqWlhmNEpGdHVzVmVoVDdmOWJqd2cxT1ViMmRTUDc5bFZnMkJqRXg2Z2E2Nkd5N2VSd0NPeHhZZTBuN21YcWV2aGs1LV9tT0JQczJvZEJDemI0dS05ckpRZXNVcUhSSC05VF9BZFNXa1kzdXEzNWkyZGlJSGJFTHB0SWNUOUs0N054Z2pjdFkydENUMXFUU1FCS2hMUdIBrwFBVV95cUxPLWdQdlF0c1hUNUNBQU5KN2dFeXAyaWREbzBGV0h0dHhzTlRtb2VkVS1ZaGtES1hqRk9fVDlmVzZvVWI2U0tObkZqMEZrTEtLN2plS3Y5c2RZWjFQdzgzZ0R2enliZWk5WTI1bjdPOERlcnRhWWZUVnJoX1BGOFZmV1VnVnRJaHJXcm5SNFllWV9McHktZVlQcmxidTQtekVnS3lwMkZFVzdwQU56S2Jr?oc=5",
-      "source": "Imagen Radio",
-      "category": "México",
-      "published_at": "2026-12-10T00:44:40Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "2b88d2c507a7818849d97fa6",
-      "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T00:40:18Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "7e30e516edbfd8b356a72eff",
-      "title": "Fed raises rates again as inflation concerns outweigh job market risks - Scripps News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTlKckU5Z0Mzb2pmaVJhNFBnSGRwMGx2XzNrMnA0X0tPa3BkMFhDWVkwT1BfXzVWMWgyRk9VaWNOSjhDaDBmd0RlbGZPNkplVlpRSTBQbG90Q3FaM0ljRkxIRk04LTZ3VWV6Ym0tcXpQUmoxTmhFb3hjenZPYVBxVE1Pc3dXMnBHRFVTUlRsRU00cDZFVzFMWEZNUVZza1JuZmR1MzN5ZzBZVExDZFE?oc=5",
-      "source": "Scripps News",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T00:40:05Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "d17da1a2437c65a64a881a0e",
-      "title": "Representantes de Estados Unidos aprueban ley que impide a legisladores y altos cargos comprar acciones - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORmpPTnRfU2NVdWdaZnloUUlxTFFLNldrV2lUUi1MbEptYXhWeExRdVlXVFNMQVNreFY4MWJaSlY2d1Y3VlQyTEEzbFEtem9BRmlTSFNPXzY0cHN6M0ZUMV9xMTFsMzBhMTVFclBpMzVFUTZ4bzB2UjM5OFFrMnV5ZFVCa0NwV0N1UThjY29weUZrOUxmUjBSTEFuZkRDbkFZMUdQOGNpTlliaS1TQmx4M3p5Z0w1MDJydHNORXNZdW5LZTBiY3VTQVFySExJUklKczIwdEJaVW1FajBVb2xHMVFlTllhWVZBLU9Bb055QVl0bjjSAfgBQVVfeXFMTkpIcDVva0dIZnE2RGV2R2c2M0FWNEFSYWJldXhuQ28xQzZIendvS3BMNDNUX3NqM3p0aUlHb1lBUDJ3d1pQaHpGZC1OVExfN1dFNk53YUZoa1BBZUw5V3VydEFYZjc5U0tQR0VDcF9UYTEzQXctZG00X01oc1N1bnJWXzBFdW5uVUhKMWNsdkZnR0p0WWQ5QjUxSm9XOGlLSEhLZmFTVUJmNXNjVEN1bjdNaW8zYktJSmdkbXdybVNpUklsaV95UjRlNFVidHRUb3l5R1RUeG5CV0p1Rlpwa1JnTHMwYUxxZ1o0TEJ5UDE4VGpJcGh3eG0?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T00:33:59Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
-    },
-    {
-      "id": "305c07810fc234851bd62824",
-      "title": "US Federal Reserve raises key interest rate by 0.25 points - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFdIQ2lIOXp0SHlzNnktYmpadU5hTnZ5QWpRR0RvNDh2UXJXcGFqak0yb2ViQzhkeEQ0Q3JHa3hGcGwzZnJWMmJWcnhCV2tTRXlsNnFMLU50M2ZrMmNGcVM5dmN3YTFZVXNCQ0hUTW5tSE5feFpEQllPdnZranlpMDRhUDNWRkctSjlTZERoMmtfUVhMRTdtU3Q5bw?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T00:33:00Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "7222a0cfc5291523e5b63794",
-      "title": "Banxico Impulsa pagos Digitales para Reducir Comisiones por Usar Tarjeta - N+",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEdnTEdSY0JpWWJVRjFLQkRCR1BLRmtFa05QMk5wb01GM0lLTktpLVNVVTdpUDJqT2xPTjJsYjd0bHByTmQyOFRpbjF3ZjNVX2hXWmZZSWtLMmI3QW8yMWNwRVFIN04xbTFLTXBDaElTMDdmVEZJQVpnVHVhOUNWMnU5VG5DbzFIS0xwN2haaHNTa0c1VTMxNHlmSlI2WW9GZkZ5Yzg3LXAtTDNYUVJES0tNbVBINVA5c2sw?oc=5",
-      "source": "N+",
-      "category": "México",
-      "published_at": "2026-12-10T00:30:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "d3db0dd3fb2fea766afd90be",
-      "title": "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
-      "url": "https://www.fool.com/investing/2026/12/09/prediction-a-usd5-000-investment-in-costco-will-be-worth-this-much-by-the-end-of-2031/?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-10T00:25:01Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "3e0ad6dacc7373ece68adc4a",
-      "title": "Interest Rate Predictions Point To More Hikes In 2027—How To Prepare - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbndEMm9oVUZReWlkZGJJSUJpY0RjNzFhZ2RBTTVZOG13OWJRMGd4SVRodlNjNWxPNHZXc3ZqMThxNmo3Wlhqdl9pYmptSzhvRm91RlNjWDIyTFhVeVJ3SFVYRC1WWmVYN19yU1dlM2hkZW1FZFlRZVVGRHBaOGNURXl0Y3NsLWht?oc=5",
-      "source": "Forbes",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T00:23:24Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "389e5ee2a28d8c9174df346f",
-      "title": "Marca Puebla Cinco de Mayo tiene el reto de reducir la informalidad en pymes: Sedetra - El Economista",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRFNack5WRDlvYXlDQklfekFIZmFONkVuN3hWcXNhVGlCaFRDaElTV25tTUtBdUpEVWlMNS1LU2pyQUlydDEtX25sbUpXTHowTzlPel9sWUVRV3QyR25zNjFrSU8wcnM4aWh6d0l1c3dfMmVMSmdNbFh1M1VGNnRnQTc1cXo1XzFIaHFCMjdnTVFJb0hYa1FJN2l0MGJOTVREQkVNd2gtZ1dzaHlNb0duSVB2UzlHZFM1RXdpa3RJQjhOZ9IBxwFBVV95cUxQQlBVcUhNRXB0YmxxNkRTZTJTRG0tdzQwakEtcm52bkRtaXF0YXV3eUtESjZoVU5LMldXenlkRmhWWmNOc2dNYUFvQmRoZkFvOXhsOERlczB6Q0hYV2VIRnN3b0JuR3N1b25RVGxHSEhscFNHX29OMGJma1lsVVEyUmIydXNBQk1wX1huRlB4NFVCRWZWTGFMM0Y0cmdMcHJNSEYwQnR3NVNyeF9KdUgxS2poQjJIWUtZMWRDWjVRX0RDZFhkZlpz?oc=5",
-      "source": "El Economista",
-      "category": "México",
-      "published_at": "2026-12-10T00:22:12Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "bb6b79ffb13154f0a8d6c227",
-      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-      "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-      "source": "CNBC / Politics",
-      "category": "Política",
-      "published_at": "2026-12-10T00:19:35Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "41b6617d2139807666fef350",
-      "title": "Five Things to Watch in Fixed-Income Markets in 2027 - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHVZWjRQODdMTk0xc0FXTWZ0bnMtN19SVTV4S1pXaEdVUUpuTmtMQW1XalFiX3E4QXhTWkZ6dVlDZHZCbnF3LWdlQTdTYnV2VDdtd1dBc1hLQlJWX3M5b2NRdG5ORkFMRE0wYXA1S19acGFYUW1ya25fb3pGdlZNOUZ2dkt3UTFDMWd5RE01cl9YYUxhazNIajQtNTdrTjQ0VEN1NXJuWFkxdnJURkdGeVl0LU96Tk5sc2xxVHo4Rng1ZS1YQmg1NUU1MWM2Qm5KNGN6RXNjUzBKaUQ0WWdpT3U3azh5aG5ibVFqY1doc1BzNDBLbkhYQXNBVHVxRGx4U1kzX3AwWTdLdw?oc=5",
-      "source": "CME Group",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-10T00:18:21Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "2ec360a0a4da3ed0a49fb23d",
-      "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-      "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-10T00:13:39Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "76d7249fced8ff2365e8db83",
-      "title": "Senate stumbles on funding proposal, as shutdown looms",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "source": "CNBC / Politics",
-      "category": "Política",
-      "published_at": "2026-12-10T00:08:43Z",
-      "collected_at": "2026-12-10T04:12:58.499617Z"
-    },
-    {
-      "id": "26a20bb8bf5665dc03974b2f",
-      "title": "Juan Pablo de Botton Falcón comparece ante el Congreso capitalino por Paquete Económico - La Razón de México",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSE85TVpueWlmRDRqVGMtTTU2WFFtc1NnN1dvbFctMjlKdkwyX0tMLVNZNUZLVGZmTEg4VE9haVNfMUdqcG1pVW5CVFFFd0czbnZ0WjFQSzJlb2hmX3NNbjVKRDhQVUg4b3VYakRHTFppS2lkMnFzdGotLWlmRngtZDhLSXN3ZDJPbDdIMng5cllYX2pDVDgtOFQ1emtBcXZ6S1lwRmRDRlE0V0U1WkFpUHVEemQwZGVwblBuVTd5NTJQVHNMUXp1WlBDVdIB5gFBVV95cUxPYWswUUhZMV9KTnVhRFdJakN1dFB1N3lzRTVZVGlpdFptT05uVVZDTnYzeTZ1MXdGYy1kVmdGRlZkeWxpekhITUJtS3h4OE53cHpNVXR2RTJ4ajNzTFdzNndPVnZzaGhZeWtsdDdfMzZaQmpXNXF3V0dIeGYzTHQwaXVrN1JUekd5VlNNTDB5Z0dEY09OenA1NW5IWng1bU1fMlNiOVR5dWxVZWhsVHFUeFVpZHdOYV85c2tyVWk0aWpGNDJQMlR5Ukx3RlZuQUVBcmpwTW1CQWU5UHNwbDRuOHlhMnBmdw?oc=5",
-      "source": "La Razón de México",
-      "category": "Política",
-      "published_at": "2026-12-10T00:00:00Z",
-      "collected_at": "2026-12-10T10:05:20.371604Z"
-    },
-    {
-      "id": "43c5c6169730223662d99dac",
-      "title": "Aprueba Congreso del Edoméx Paquete Fiscal 2027 por más de 433 mil mdp - DigitalMex Periodismo confiable",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFhWc3ctUTJCS2x4X1hjMDB0eHdmVkJLNFA1UmRLcXQtQnJhRVp5clo5a1g1c0lzaURyMURBZkZBZE5VUEJfM1lTNDNjcEgtcGFmN1NPTUt4dmN1Q0hveWJKeWVwTGZlVmpJME41RFpmWk9LdGdhbFJNdjdPcXBEaFlRbjFwZDgxWGVMX0pDTEpWWUJLWE8yVGo0cnNBZkYwdVdCRHUwSkRJeVZMRS1jdWZnQnJNWVJJ?oc=5",
-      "source": "DigitalMex Periodismo confiable",
-      "category": "Política",
-      "published_at": "2026-12-09T23:58:05Z",
-      "collected_at": "2026-12-11T06:38:25.493996Z"
     }
   ]
 }
